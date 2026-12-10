@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "fleet_title": "App Hub — iOS Fleet",
   "repository": "unclip12/Arsh-ios-apps",
-  "last_updated": "2026-12-07T21:35:00+05:30",
+  "last_updated": "2026-12-10T11:49:00+05:30",
   "apps": {
     "com.arsh12.ytpro.ios": {
       "app_id": "ytpro",
@@ -108,6 +108,7 @@
       "file_size": "93 MB",
       "github_download_url": "https://github.com/unclip12/Arsh-ios-apps/releases/download/v1.4/INF_Pro.ipa",
       "whats_new": [
+        "Full-details Liquid Glass Version Picker sheet (no truncated stream names/sizes) & live outside-to-inside multi-version linkage in More -> Version",
         "Full custom Liquid Glass player overlay with Lock, Aspect/Zoom, Screenshot, Video & Audio/Subtitle sheets",
         "Real-time 1-Tap Media Info HUD (HEVC, DV P8.1, HDR10+, bitrate, FPS & MetalFX telemetry)",
         "Retina vector subtitles (10%–250% scale, fonts, colors, background, PGS offset, 8-way Mask) with 2-way Infuse settings sync",
