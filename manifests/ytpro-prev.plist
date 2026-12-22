@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://github.com/unclip12/Arsh-ios-apps/releases/download/ytpro-v1.3/YT_Pro.ipa</string>
+					<string>https://github.com/unclip12/Arsh-ios-apps/releases/download/ytpro-v1.4/YT_Pro.ipa</string>
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -19,7 +19,7 @@
 				<key>bundle-identifier</key>
 				<string>com.arsh12.ytpro.ios</string>
 				<key>bundle-version</key>
-				<string>21.47.6 (Fleet v1.3)</string>
+				<string>21.49.5 (Fleet v1.4)</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>
